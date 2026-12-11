@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Description: Ping Sweep Linux
 # ping_sweep.sh 192.168.0.1/24
 # Creator: Smith Braz 5M1TH 
 # Date: 11 - Dec - 2026
