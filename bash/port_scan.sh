@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Description: Port Scanner Linux
 # port_scan.sh 192.168.0.1 [porta|inicio-fim]
 # Creator: Smith Braz 5M1TH 
 # Date: 11 - Dec - 2026
