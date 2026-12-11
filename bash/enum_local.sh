@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Description: Fast and Basic Enumerator Linux Hosts
 # enum_local.sh — enumeração rápida de host Linux
 # Creator: Smith Braz 5M1TH 
 # Date: 11 - Dec - 2026
