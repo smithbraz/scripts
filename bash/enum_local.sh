@@ -2,7 +2,7 @@
 # enum_local.sh — enumeração rápida de host Linux
 # Creator: Smith Braz 5M1TH 
 # Date: 11 - Dec - 2026
-# Usage: $ chmod +x enum_local.sh && ./enum_local.sh
+# Usage: $ chmod +x enum_local.sh && ./enum_local.sh | tee /tmp/enum.txt
 
 set -u
 
