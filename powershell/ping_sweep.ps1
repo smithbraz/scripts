@@ -1,7 +1,7 @@
 # ping_sweep.ps1 192.168.0.0/24
 # Creator: Smith Braz 5M1TH 
 # Date: 11 - Dec - 2026
-# Usage: $ chmod +x enum_local.sh && ./enum_local.sh
+# Usage: powershell -ep bypass -File .\ping_sweep.ps1 192.168.0.0/24
 
 param([Parameter(Mandatory)][string]$Cidr,[int]$Batch=200,[int]$Timeout=1000)
 $ip,$bits = $Cidr -split '/'; $bits = [int]$bits
